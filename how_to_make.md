@@ -10,7 +10,7 @@
   
 # electronic components 
 
-all brough online and shipped in can refrence the BOM including : 
+all brough online and shipped in can refrence the BOM including: 
 - ESP32 development board
 - LiPo battery 3.7V 1500mAh
 - TP4056 charging module
